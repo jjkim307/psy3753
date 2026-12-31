@@ -10,6 +10,7 @@ Student-facing page: https://psy3753.jeongjinkim.com/
 
 - `index.html` — root landing page listing offerings
 - `robots.txt` — keeps the site out of search results
+- `s27/` — Spring 2027 offering (PSY 3753-996), same layout as `f26/`
 - `f26/` — Fall 2026 offering
   - `index.html` — the syllabus itself, a self-contained bundled page
   - `syllabus.pdf` — same syllabus as a PDF (stable URL; superseded versions live in git history)
@@ -31,7 +32,7 @@ published pair.
 ## Updating the syllabus
 
 1. Produce new `.html` and `.pdf` exports into the Syllabus folder, keeping the names.
-2. Run `update-syllabus psy3753` locally.
+2. Run `update-syllabus psy3753` locally (Fall 2026), or `update-syllabus psy3753 s27` (Spring 2027; source folder `Dropbox/OU/Teaching/04. S27/S27_PSY 3753-996 - Intro to I-O Psychology/Syllabus/`).
 
 The script copies both exports into `f26/`, re-applies the noindex tags to the
 HTML, commits, and pushes. GitHub Pages redeploys automatically; the student URL
